@@ -10,7 +10,7 @@ You can learn how to install BotBuilder either on a server or in your Integrated
 - Some good providers are [Bot-Hosting.net](https://bot-hosting.net/?aff=729925442324398160) & [MCST](https://mcst.io) as they are free, 24/7 online & have a relative good uptime.
 - Most providers have different ways of creating a server therefore I can't help you here. But most providers follow the same steps, creating an account, picking a hosting plan, and then making the purchase.
 
-> **Note:** BotBuilder requires a MySQL database and an additional port, so it is highly recommended that you try hosting on [Bot-Hosting.net](https://bot-hosting.net).
+> **Note:** BotBuilder requires a MySQL database and an additional port, so it is highly recommended that you try hosting on [Bot-Hosting.net](https://bot-hosting.net/?aff=729925442324398160).
 
 2. Setting up the server
 
