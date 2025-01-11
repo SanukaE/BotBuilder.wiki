@@ -1,16 +1,12 @@
-## On this page
-
-You can learn how to install BotBuilder either on a server or in your Integrated Development Environment (IDE).
-
-### Installing On A Server
+## Installing On A Server
 
 1. Creating a server
 
 - Pick a good hosting provider that supports hosting a Discord bot on NodeJS.
-- Some good providers are [Bot-Hosting.net](https://bot-hosting.net/?aff=729925442324398160) & [MCST](https://mcst.io) as they are free, 24/7 online & have a relative good uptime.
+- Some good providers are [Bot-Hosting.net](https://bot-hosting.net/?aff=729925442324398160) & [MCST](https://dash.mc-servers.tech/affiliate/0mioHEZa) as they are free, 24/7 online & have a relative good uptime.
 - Most providers have different ways of creating a server therefore I can't help you here. But most providers follow the same steps, creating an account, picking a hosting plan, and then making the purchase.
 
-> **Note:** BotBuilder requires a MySQL database and an additional port, so it is highly recommended that you try hosting on [Bot-Hosting.net](https://bot-hosting.net/?aff=729925442324398160).
+> **Note:** BotBuilder requires a MySQL database and an additional port, so it is highly recommended that you try hosting on [MCST](https://dash.mc-servers.tech/affiliate/0mioHEZa).
 
 2. Setting up the server
 
@@ -75,6 +71,6 @@ GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
 - Join our [Discord server](https://discord.gg/fpkASGjwYT) to get the latest updates on my projects, make suggestions, or get help. Anyone is welcome to join!
 - This project is free & I would like to keep working on projects like these so it would mean a lot if you could make a generous contribution to the project by making a one-time donation of any amount [here](https://buy.stripe.com/28oeVWcQX6881Hi6oo).
 
-### Installing In An IDE
+## Installing In An IDE
 
 Soon...
