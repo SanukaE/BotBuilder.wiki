@@ -146,4 +146,64 @@
 
 # Configuration Variables
 
+## productionGuildID 
+
+This is your public discord server ID.
+
+Eg: `"productionGuildID": "1055384504841285682"`
+
+## developmentGuildID
+
+This is your development discord server ID. This can be same as your `productionGuildID` but your bot will then treat every member on your server as a developer, allowing any member on your server to use `dev only` actions. When an action is marked as `dev only` that action can only be runed on this server.
+
+Eg: `"developmentGuildID": "1220680255078010901"`
+
+## isMaintenanceEnabled
+
+The default value is set to false. If it was set to true, your bot will be in maintenance mode & all actions will be blocked but for members in your development server will still be able to perform these actions.
+
+Eg: `"isMaintenanceEnabled": false`
+
+## minecraftServerIP
+
+This is your Minecraft server IP.
+
+Eg: `"minecraftServerIP": "hypixel.net"`
+
+## isMinecraftServerBedrock
+
+Set this to true if your Minecraft server IP you provided is Bedrock.
+
+Eg: `"isMinecraftServerBedrock": false`
+
+## geminiModel
+
+Soon...
+
+## disabledCategories
+
+Soon...
+
+## webServerIP
+
+Soon...
+
+## webServerPort
+
+Soon...
+
+## appMotto
+
+Soon...
+
+## appActivity
+
+Soon...
+
+## punishmentAppealLink
+
+Soon...
+
+## autoModEnvProtection
+
 Soon...
