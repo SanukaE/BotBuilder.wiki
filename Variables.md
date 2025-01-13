@@ -178,32 +178,50 @@ Eg: `"isMinecraftServerBedrock": false`
 
 ## geminiModel
 
-Soon...
+This is the [Gemini Model](https://ai.google.dev/gemini-api/docs#meet-the-models) you want to use.
+
+Eg: `"geminiModel": "gemini-1.5-flash"`
 
 ## disabledCategories
 
-Soon...
+A list of all the action category names you want to disable.
+
+Eg: `"disabledCategories": ["categoryOne", "categoryTwo"]`
 
 ## webServerIP
 
-Soon...
+This is your server IP for the API.
+
+Eg: `"webServerIP": "localhost"`
 
 ## webServerPort
 
-Soon...
+This is the extra port for the API. Setting it to `0` will get your bot to use any aviable port.
+
+Eg: `"webServerPort": 3000`
 
 ## appMotto
 
-Soon...
+This is the text you want to add to the footer section of every embed. If set your bot's logo will also be displayed.
+
+Eg: `"appMotto": "Your Free, Open-Source, All-In-One Discord Companion"`
 
 ## appActivity
 
-Soon...
+This is your bot's activity status.
+
+Eg: `"appActivity": "🤖 Powered by BotBuilder!"`
 
 ## punishmentAppealLink
 
-Soon...
+This is for your punishment appleal link. This is so that member who get's punished can appeal using this link.
+
+Eg: `"punishmentAppealLink": "N/A"`
 
 ## autoModEnvProtection
 
-Soon...
+Enabling this will create a new rule for your AutoMod in your production server that will block & timeout members who send messages that have send messages that contain values from your `.env` file.
+
+> **Important:** Enabling this is not recommended because then members that have permission to view your AutoMod rules or your server's Audit Logs can see your values in your `.env` file. If you do want to enable this feature make sure that only your trusted staff members can view your server's Audit Logs & AutoMod rules. Keep in mind that some bots log changes to AutoMod's Rules so, disabling these logs would also be a good idea.
+
+Eg: `"autoModEnvProtection": false`
