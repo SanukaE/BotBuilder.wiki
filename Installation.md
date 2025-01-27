@@ -10,7 +10,7 @@
 
 2. **Setting up the server**
 
-- Download the latest version of BotBuilder from [here](https://github.com/SanukaE/BotBuilder/releases). This is the file with the name `BotBuilder-v1.x.x.zip`.
+- Download the latest version of BotBuilder from [here](https://github.com/SanukaE/BotBuilder/releases) or from [BuiltByBit](https://builtbybit.com/resources/botbuilder.59151/) (recommended). This is the file with the name `BotBuilder-v1.x.x.zip`.
 - Once the file is downloaded to your computer, upload it into your server file manager.
 - Once the upload is complete, unarchive/unzip the file. In most servers, this is done by clicking on the three dots on the right side of the file & then clicking on "unarchive".
 - You should see all the zip file contents being extracted into your root directory. Once this is done you can delete the `BotBuilder-v1.x.x.zip` file as it is no longer needed.
