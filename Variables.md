@@ -35,7 +35,7 @@
 
 1. **Generate OAuth2 URL for Bot**
    - In your application settings, go to the "OAuth2" tab.
-   - Under "OAuth2 URL Generator", select the "bot" scope.
+   - Under "OAuth2 URL Generator", select the "applications.commands" & "bot" scope.
    - Scroll down and select "Administrator" under "Bot Permissions".
 
 2. **Add the Bot to Your Server**
