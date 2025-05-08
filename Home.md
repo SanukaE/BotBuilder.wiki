@@ -1,3 +1,5 @@
+> 🚨 This wiki is currently outdated. For better support, I suggest joining our Discord server: [https://discord.gg/fpkASGjwYT](https://discord.gg/fpkASGjwYT). I apologise for any inconvenience caused.
+
 # Welcome to BotBuilder Wiki
 
 BotBuilder is your free, open-source, all-in-one Discord companion.
